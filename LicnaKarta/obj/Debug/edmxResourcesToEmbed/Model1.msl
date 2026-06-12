@@ -1,0 +1,97 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Mapping Space="C-S" xmlns="http://schemas.microsoft.com/ado/2009/11/mapping/cs">
+  <EntityContainerMapping StorageEntityContainer="RVS2026LicnaKartaV1ModelStoreContainer" CdmEntityContainer="RVS2026LicnaKartaV1Entities">
+    <EntitySetMapping Name="Dokumentacijas">
+      <EntityTypeMapping TypeName="RVS2026LicnaKartaV1Model.Dokumentacija">
+        <MappingFragment StoreEntitySet="Dokumentacija">
+          <ScalarProperty Name="IDDokumentacije" ColumnName="IDDokumentacije" />
+          <ScalarProperty Name="IDZahteva" ColumnName="IDZahteva" />
+          <ScalarProperty Name="NazivDokumenta" ColumnName="NazivDokumenta" />
+          <ScalarProperty Name="Dostavljeno" ColumnName="Dostavljeno" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="Gradjanins">
+      <EntityTypeMapping TypeName="RVS2026LicnaKartaV1Model.Gradjanin">
+        <MappingFragment StoreEntitySet="Gradjanin">
+          <ScalarProperty Name="JMBG" ColumnName="JMBG" />
+          <ScalarProperty Name="Ime" ColumnName="Ime" />
+          <ScalarProperty Name="Prezime" ColumnName="Prezime" />
+          <ScalarProperty Name="DatumRodjenja" ColumnName="DatumRodjenja" />
+          <ScalarProperty Name="Pol" ColumnName="Pol" />
+          <ScalarProperty Name="Drzavljanstvo" ColumnName="Drzavljanstvo" />
+          <ScalarProperty Name="AdresaPrebivalista" ColumnName="AdresaPrebivalista" />
+          <ScalarProperty Name="KontaktTelefon" ColumnName="KontaktTelefon" />
+          <ScalarProperty Name="Email" ColumnName="Email" />
+          <ScalarProperty Name="BrojStareLK" ColumnName="BrojStareLK" />
+          <ScalarProperty Name="DatumIstekaLK" ColumnName="DatumIstekaLK" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="IstorijaStatusaZahtevas">
+      <EntityTypeMapping TypeName="RVS2026LicnaKartaV1Model.IstorijaStatusaZahteva">
+        <MappingFragment StoreEntitySet="IstorijaStatusaZahteva">
+          <ScalarProperty Name="IDIstorije" ColumnName="IDIstorije" />
+          <ScalarProperty Name="IDZahteva" ColumnName="IDZahteva" />
+          <ScalarProperty Name="StariStatus" ColumnName="StariStatus" />
+          <ScalarProperty Name="NoviStatus" ColumnName="NoviStatus" />
+          <ScalarProperty Name="DatumPromene" ColumnName="DatumPromene" />
+          <ScalarProperty Name="Korisnik" ColumnName="Korisnik" />
+          <ScalarProperty Name="Napomena" ColumnName="Napomena" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="Korisniks">
+      <EntityTypeMapping TypeName="RVS2026LicnaKartaV1Model.Korisnik">
+        <MappingFragment StoreEntitySet="Korisnik">
+          <ScalarProperty Name="IDKorisnika" ColumnName="IDKorisnika" />
+          <ScalarProperty Name="KorisnickoIme" ColumnName="KorisnickoIme" />
+          <ScalarProperty Name="Sifra" ColumnName="Sifra" />
+          <ScalarProperty Name="Ime" ColumnName="Ime" />
+          <ScalarProperty Name="Prezime" ColumnName="Prezime" />
+          <ScalarProperty Name="Uloga" ColumnName="Uloga" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="RoditeljStarateljs">
+      <EntityTypeMapping TypeName="RVS2026LicnaKartaV1Model.RoditeljStaratelj">
+        <MappingFragment StoreEntitySet="RoditeljStaratelj">
+          <ScalarProperty Name="IDRoditelja" ColumnName="IDRoditelja" />
+          <ScalarProperty Name="IDZahteva" ColumnName="IDZahteva" />
+          <ScalarProperty Name="ImePrezime" ColumnName="ImePrezime" />
+          <ScalarProperty Name="JMBG" ColumnName="JMBG" />
+          <ScalarProperty Name="Srodstvo" ColumnName="Srodstvo" />
+          <ScalarProperty Name="KontaktTelefon" ColumnName="KontaktTelefon" />
+          <ScalarProperty Name="Email" ColumnName="Email" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="sysdiagrams">
+      <EntityTypeMapping TypeName="RVS2026LicnaKartaV1Model.sysdiagram">
+        <MappingFragment StoreEntitySet="sysdiagrams">
+          <ScalarProperty Name="name" ColumnName="name" />
+          <ScalarProperty Name="principal_id" ColumnName="principal_id" />
+          <ScalarProperty Name="diagram_id" ColumnName="diagram_id" />
+          <ScalarProperty Name="version" ColumnName="version" />
+          <ScalarProperty Name="definition" ColumnName="definition" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="Zahtevs">
+      <EntityTypeMapping TypeName="RVS2026LicnaKartaV1Model.Zahtev">
+        <MappingFragment StoreEntitySet="Zahtev">
+          <ScalarProperty Name="IDZahteva" ColumnName="IDZahteva" />
+          <ScalarProperty Name="JMBGGradjanina" ColumnName="JMBGGradjanina" />
+          <ScalarProperty Name="DatumPodnosenja" ColumnName="DatumPodnosenja" />
+          <ScalarProperty Name="RazlogIzdavanja" ColumnName="RazlogIzdavanja" />
+          <ScalarProperty Name="TipZahteva" ColumnName="TipZahteva" />
+          <ScalarProperty Name="MestoPodnosenja" ColumnName="MestoPodnosenja" />
+          <ScalarProperty Name="StatusZahteva" ColumnName="StatusZahteva" />
+          <ScalarProperty Name="Napomena" ColumnName="Napomena" />
+          <ScalarProperty Name="BrojNoveLK" ColumnName="BrojNoveLK" />
+          <ScalarProperty Name="DatumIstekaNoveLK" ColumnName="DatumIstekaNoveLK" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+  </EntityContainerMapping>
+</Mapping>
